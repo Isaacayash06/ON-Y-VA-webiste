@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+.next/
+dist/
+out/
+.env
+.env.*
+!.env.example
+.vercel/
+*.log
