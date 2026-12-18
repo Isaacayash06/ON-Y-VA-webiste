@@ -8,3 +8,15 @@ out/
 !.env.example
 .vercel/
 *.log
+
+# sketches: herramientas de comprobación y partes del kit de diseño que la página no usa
+.taste-skill/
+sketches/*/shots/tiles/
+sketches/*/assets/scenes/
+sketches/*/assets/objects/
+sketches/*/assets/effects/
+sketches/*/assets/components/
+sketches/*/assets/diagrams/
+sketches/*/assets/photos/
+sketches/*/assets/layout/img/
+sketches/*/assets/moments/_demo/
